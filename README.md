@@ -7,16 +7,16 @@ Official Agent Skills for the Autoverse scholarly literature CLI.
 Install all Skills globally:
 
 ```bash
-npx skills add Our-goal-is-Nature/autoverse-skills -g -y
+npx skills add autoverse-labs/autoverse-skills -g -y
 ```
 
 Install one Skill:
 
 ```bash
-npx skills add Our-goal-is-Nature/autoverse-skills --skill autoverse-cli -g -y
-npx skills add Our-goal-is-Nature/autoverse-skills --skill autoverse-topic-prep -g -y
-npx skills add Our-goal-is-Nature/autoverse-skills --skill autoverse-seed-expand -g -y
-npx skills add Our-goal-is-Nature/autoverse-skills --skill universe-research -g -y
+npx skills add autoverse-labs/autoverse-skills --skill autoverse-cli -g -y
+npx skills add autoverse-labs/autoverse-skills --skill autoverse-topic-prep -g -y
+npx skills add autoverse-labs/autoverse-skills --skill autoverse-seed-expand -g -y
+npx skills add autoverse-labs/autoverse-skills --skill universe-research -g -y
 ```
 
 Update the installed Skills:
